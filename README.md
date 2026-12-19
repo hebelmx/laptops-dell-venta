@@ -24,3 +24,7 @@ Catálogo de laptops Dell usadas de oficina, en venta en Querétaro.
    google-chrome --headless=new --no-pdf-header-footer --virtual-time-budget=8000 --print-to-pdf=catalogo.pdf "file://$PWD/index.html"
    ```
 3. `git commit -am "..." && git push`. GitHub Pages publica en uno o dos minutos.
+
+## Carpeta privado/
+
+No se sube a GitHub (está en `.gitignore`). Tiene el inventario, los precios internos, el estado de cada equipo, las fotos originales y las etiquetas.
